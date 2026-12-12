@@ -1,0 +1,472 @@
+<title>Ayomide Amuda portfolio</title>
+<meta name="claude:search" content="A personal portfolio site for an AI agent and automation builder. It opens with a portrait beside an animated live-call card, then an interactive sales leak calculator, a drawn multi-agent pipeline, client case studies, services, offers, recent LinkedIn posts, an about section and contact details. Steel-grey and black with a red accent, like a control room. Also known as a freelancer portfolio, personal website or resume site.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Ayomide (Chris) Amuda, founder of CDG NEXUS. AI voice agents, n8n and GoHighLevel automation, CRM pipelines and nurture systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, with energy: a builder's portfolio for business owners and hiring managers
+   IDEA a control room watching a real lead get answered, scored and booked
+   PICTURE portrait in a steel frame with a live call card typing and a "booked" alert popping; pipeline with a travelling token below
+   COLOUR steel #d5dbe0 ground, white panels, near-black ink, alarm red #e8251a; night #16191c
+   TYPE Inter Tight 700/800 display + Inter text
+   LAYOUT laptop: headline + figures left, portrait and call card right; phone: headline, portrait, call card, figures */
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#ffffff,#1f2327);--ink:light-dark(#0b0d0f,#eef1f3);--soft:light-dark(#4a535b,#a3adb5);--line:light-dark(#b9c1c8,#30363c);--red:#e8251a;--deep:#0b0d0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.04;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.brand{font:700 17px "Inter Tight",sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 var(--red);animation:ping 2.4s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 60%,transparent)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
+nav a.l{text-decoration:none;color:var(--soft);font-size:15px;position:relative}
+nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--red);transform:scaleX(0);transition:transform .25s}
+nav a.l:hover{color:var(--ink)}nav a.l:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:8px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:0;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px -8px var(--red)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{box-shadow:none;background:var(--ink);color:var(--bg)}
+.btn .ar{transition:transform .2s}.btn:hover .ar{transform:translateX(4px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:6px 14px 6px 10px;margin-bottom:22px}
+h1{font-size:clamp(38px,5.4vw,62px)}
+h1 .swap{display:inline-block;color:var(--red);min-width:6ch}
+h1 .swap span{display:inline-block;animation:rise .5s both}
+@keyframes rise{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}
+.lede{font-size:18px;max-width:56ch;margin:20px 0 26px;color:var(--soft)}
+.lede strong{color:var(--ink);font-weight:600}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
+.fg{border-left:3px solid var(--red);padding:2px 0 2px 12px}
+.fg .n{display:block;font:800 clamp(28px,3vw,38px)/1 "Inter Tight",sans-serif;white-space:nowrap}
+.fg .t{font-size:14px;color:var(--soft);display:block;margin-top:6px}
+.stage{position:relative;aspect-ratio:4/4.6;max-width:500px;justify-self:end;width:100%}
+.frame{position:absolute;inset:0 0 0 8%;border-radius:18px;overflow:hidden;background:var(--deep);border:1px solid var(--line)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.mono{position:absolute;inset:0;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#1b1f23 0 2px,#15181b 2px 14px)}
+.mono b{font:800 clamp(80px,12vw,150px)/1 "Inter Tight",sans-serif;color:#eef1f3;letter-spacing:-.05em}
+.mono b i{font-style:normal;color:var(--red)}
+.mono small{position:absolute;bottom:16px;font-size:13px;color:#a3adb5}
+.ring{position:absolute;right:-14px;top:-14px;width:96px;height:96px;animation:spin 18s linear infinite}
+.ring text{font:600 10.5px Inter,sans-serif;letter-spacing:.18em;fill:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.call{position:absolute;left:0;bottom:9%;width:min(78%,330px);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 24px 40px -24px rgba(0,0,0,.55);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.call header{display:flex;align-items:center;gap:10px;font-size:13.5px;margin-bottom:10px}
+.call header b{font-weight:600}
+.wave{display:flex;gap:2px;align-items:center;height:18px;margin-left:auto}
+.wave i{width:3px;background:var(--red);border-radius:2px;animation:wv 1s ease-in-out infinite}
+@keyframes wv{0%,100%{height:4px}50%{height:16px}}
+.lines{font-size:14px;line-height:1.45;min-height:120px;display:grid;gap:6px;align-content:start}
+.lines p{margin:0;animation:rise .35s both}
+.lines .ai{color:var(--soft)}.lines .ai b{color:var(--ink)}
+.lines .who{font-weight:600;color:var(--ink)}
+.toast{position:absolute;right:-6px;top:18%;background:var(--deep);color:#fff;border-radius:12px;padding:12px 14px;font-size:14px;display:flex;gap:10px;align-items:center;box-shadow:0 20px 36px -20px rgba(0,0,0,.7);opacity:0;transform:translateY(10px) scale(.96);transition:.4s}
+.toast.on{opacity:1;transform:none}
+.toast .ck{width:26px;height:26px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-weight:700}
+.toast small{display:block;color:#a3adb5;font-size:12.5px}
+.marq{background:var(--deep);color:#eef1f3;overflow:hidden;padding-block:16px;border-block:1px solid #30363c}
+.track{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite;font:600 19px "Inter Tight",sans-serif;white-space:nowrap}
+.track span{display:flex;align-items:center;gap:44px}.track span::after{content:"";width:7px;height:7px;background:var(--red);border-radius:50%}
+.marq:hover .track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+h2{font-size:clamp(32px,4vw,46px);margin-bottom:10px}
+.sub{color:var(--soft);margin:0 0 30px;max-width:62ch;font-size:17px}
+.fig{position:relative;height:300px;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.case{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .3s,border-color .3s,box-shadow .3s;overflow:hidden}
+.case::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.case:hover{transform:translateY(-4px);border-color:var(--ink);box-shadow:0 26px 40px -30px rgba(0,0,0,.6)}
+.case:hover::before{transform:scaleX(1)}
+.case.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px}
+.who{font-size:14px;color:var(--soft)}
+.case h3{font-size:25px}
+.case p{margin:0}
+.case ul{margin:0;padding-left:18px}.case li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tag{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px;align-content:center}
+.nums div{border-left:3px solid var(--red);padding:2px 0 2px 14px}
+.nums b{display:block;font:800 44px/1 "Inter Tight",sans-serif}
+.nums span{font-size:14px;color:var(--soft)}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-bottom:28px}
+@media(min-width:1100px){.svc.five{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.svcgrp{display:flex;align-items:center;gap:14px;margin:6px 0 16px;font:600 15px Inter,sans-serif;color:var(--soft)}
+.svcgrp::after{content:"";flex:1;height:1px;background:var(--line)}
+.svc ul{margin:12px 0 0;padding:0;list-style:none;font-size:14.5px;display:grid;gap:6px}
+.svc li{display:flex;gap:8px}.svc li::before{content:"";flex:none;width:6px;height:6px;margin-top:.6em;border-radius:50%;background:var(--red)}
+.svc article:hover li{color:#eef1f3}
+.howto{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end;margin-bottom:24px}
+.deskph{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3}
+.deskph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.2s}
+.deskph:hover img{transform:scale(1.05)}
+.deskph figcaption{position:absolute;left:12px;bottom:12px;background:var(--deep);color:#fff;font-size:13px;padding:4px 10px;border-radius:99px}
+nav .li{display:grid;place-items:center;width:40px;height:40px;border-radius:8px;border:1px solid var(--line)}
+nav .li svg{width:18px;height:18px;fill:var(--ink)}
+nav .li:hover{background:#0a66c2;border-color:#0a66c2}nav .li:hover svg{fill:#fff}
+.frame .litag{position:absolute;z-index:2;left:50%;top:14px;transform:translate(-50%,-8px);background:#0a66c2;color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;opacity:0;transition:.3s;white-space:nowrap}
+.frame:hover .litag{opacity:1;transform:translate(-50%,0)}
+.frame img{transition:transform 1s}.frame:hover img{transform:scale(1.04)}
+.scan{background:var(--deep);color:#eef1f3}
+.scan .sub{color:#a3adb5}
+.scanbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.ctrl,.read{background:#15181b;border:1px solid #30363c;border-radius:14px;padding:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{font:500 15px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:99px;border:1px solid #30363c;background:transparent;color:#eef1f3;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.ctrl label{display:flex;justify-content:space-between;gap:10px;font-size:15px;margin-top:14px;color:#a3adb5}
+.ctrl output{color:#fff;font-weight:600;white-space:nowrap}
+.ctrl input[type=range]{width:100%;height:44px;accent-color:var(--red);background:transparent}
+.note{font-size:13px;color:#7e8890;margin:10px 0 0}
+.read .lbl{font-size:14px;color:#a3adb5}
+.read .big{font:800 clamp(48px,6vw,76px)/1 "Inter Tight",sans-serif;color:var(--red);margin:6px 0 4px}
+.read .yr{color:#eef1f3;font-size:17px}
+.meter{height:10px;border-radius:99px;background:#2a2f34;margin:16px 0;overflow:hidden}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,#ff8a3d,var(--red));transition:width .4s}
+.rec{font-size:15.5px;color:#cfd5da}.rec b{color:#fff}
+.agents{list-style:none;padding:0;margin:10px 0 20px;display:grid;gap:8px}
+.agents li{display:flex;gap:10px;align-items:center;background:#1c2024;border:1px solid #30363c;border-radius:10px;padding:10px 12px;font-size:15px}
+.agents li::before{content:"";width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.15);flex:none}
+.offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.offer article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .3s}
+.offer article:hover{transform:translateY(-4px)}
+.offer .hot{background:var(--red);color:#fff;border-color:var(--red)}
+.offer .price{font:700 15px Inter,sans-serif;color:var(--red)}.offer .hot .price{color:#fff}
+.offer h3{font-size:24px}.offer p{margin:0;flex:1}
+.offer a{font-weight:600;text-decoration:none}
+.postshead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.post{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .3s,border-color .3s}
+.post:hover{transform:translateY(-4px);border-color:#0a66c2}
+.pm{display:flex;justify-content:space-between;font-size:13.5px;color:var(--soft)}
+.ptag{color:#0a66c2;font-weight:600}
+.post h3{font-size:20px}.post p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.pgo{font-weight:600;font-size:14.5px}
+.gradph{float:right;width:min(42%,220px);margin:0 0 16px 20px;border-radius:14px;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line)}
+.gradph img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.svc article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;transition:background .3s,color .3s,transform .3s}
+.svc article:hover{background:var(--deep);color:#eef1f3;transform:translateY(-4px)}
+.svc article:hover p{color:#a3adb5}
+.svc svg{width:40px;height:40px;margin-bottom:14px;stroke:var(--red);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:20px;margin-bottom:8px}
+.svc p{margin:0;color:var(--soft);font-size:15.5px;transition:color .3s}
+.dark{background:var(--deep);color:#eef1f3}
+.dark .sub{color:#a3adb5}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:26px}
+.stack h3{font:500 15px Inter,sans-serif;letter-spacing:0;color:#a3adb5;margin-bottom:10px}
+.stack .tag{background:#1c2024;border-color:#30363c;color:#eef1f3;transition:border-color .2s}
+.stack .tag:hover{border-color:var(--red)}
+.stack .tag.next{border-style:dashed;color:#a3adb5}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.about p{margin:0 0 14px;max-width:62ch;font-size:17px}
+.facts{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 22px;margin:0}
+.facts div{display:grid;grid-template-columns:8.5em 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts dt{color:var(--soft);font-size:14.5px}.facts dd{margin:0}
+.contact{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;right:-8%;top:-40%;width:46vw;max-width:620px;aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.25);box-shadow:0 0 0 60px rgba(255,255,255,.06),0 0 0 120px rgba(255,255,255,.04);pointer-events:none}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center;position:relative;z-index:1}
+.contact h2{font-size:clamp(34px,4.4vw,54px)}
+.contact p{margin:14px 0 0;max-width:52ch;font-size:17px}
+.clist{display:grid;gap:10px}
+.clist a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;color:#0b0d0f;border-radius:10px;padding:16px 18px;text-decoration:none;font-weight:600;overflow-wrap:anywhere;transition:transform .2s}
+.clist a:hover{transform:translateX(6px)}
+.clist a span{font-weight:400;color:#4a535b;white-space:nowrap}
+footer{font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:960px){.posts,.offer{grid-template-columns:repeat(2,minmax(0,1fr))}.scanbox{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.case.wide{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.howto{grid-template-columns:minmax(0,1fr)}.hero,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.stage{justify-self:center;max-width:420px}.work{grid-template-columns:minmax(0,1fr)}nav a.l{display:none}.fig{height:440px}}
+@media(max-width:600px){.posts,.offer{grid-template-columns:minmax(0,1fr)}nav .wrap{gap:10px}nav .btn{padding:0 14px}.ring{right:4px;top:-10px;width:80px;height:80px}.toast{right:4px}}
+@media(max-width:480px){.svc{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:minmax(0,1fr)}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}.call{width:88%}}
+</style>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><span class="dot"></span>Ayomide Amuda</a>
+  <a class="l" href="#work">Work</a><a class="l" href="#services">Services</a><a class="l" href="#stack">Stack</a><a class="l" href="#about">About</a>
+  <a class="l" href="#posts">Posts</a>
+  <a class="li" href="https://www.linkedin.com/in/ayomide-amudafunnel" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+  <a class="btn" href="https://calendly.com/chrisdigital1000/new-meeting">Book a call</a>
+</div></nav>
+
+<header class="band" id="top"><div class="wrap hero">
+  <div>
+    <span class="avail"><span class="dot"></span>Founder, CDG NEXUS · US, UK, CA, AU and UAE clients</span>
+    <h1>An AI sales team that <span class="swap" id="swap"><span>answers</span></span><br>every lead for you.</h1>
+    <p class="lede">I'm <strong>Ayomide Amuda</strong>. I build custom AI agents on Claude, GPT and voice AI: multi-agent teams that answer every call and message, qualify, book, follow up until the customer buys, and report it all back to your CRM. Plus the custom CRMs, apps, websites and ads around them.</p>
+    <div class="ctas"><a class="btn" href="#scan">Find my sales leaks <span class="ar">→</span></a><a class="btn ghost" href="https://calendly.com/chrisdigital1000/new-meeting">Free AI sales audit</a></div>
+    <div class="figs">
+      <div class="fg"><span class="n" data-to="10" data-suf="+">10+</span><span class="t">client builds across 5 industries</span></div>
+      <div class="fg"><span class="n" data-to="70" data-suf="+">70+</span><span class="t">GHL workflows rebuilt for one client</span></div>
+      <div class="fg"><span class="n">24/7</span><span class="t">AI receptionists live for 3 businesses</span></div>
+    </div>
+  </div>
+  <div class="stage">
+    <a class="frame" href="https://www.linkedin.com/in/ayomide-amudafunnel" aria-label="Ayomide Amuda on LinkedIn">
+      <span class="litag">View on LinkedIn →</span>
+      <img id="photo" src="chris.jpg" alt="Ayomide Amuda" style="object-position:50% 20%" onerror="this.remove()">
+      <div class="mono" id="mono"><b>A<i>.</i>A</b></div>
+    </a>
+    <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1 -76 0"/></defs><circle cx="50" cy="50" r="49" fill="var(--panel)" stroke="var(--line)"/><text><textPath href="#c">AI AGENTS • AUTOMATION • CRM • </textPath></text><circle cx="50" cy="50" r="6" fill="var(--red)"/></svg>
+    <div class="toast" id="toast"><span class="ck">✓</span><div>Appointment booked<small id="tsub">Tue 10:30 · added to calendar</small></div></div>
+    <div class="call" aria-label="Example AI receptionist call">
+      <header><span class="dot"></span><b>AI receptionist</b><span style="color:var(--soft)">· sample call</span><span class="wave"><i></i><i style="animation-delay:.15s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.45s"></i><i style="animation-delay:.6s"></i></span></header>
+      <div class="lines" id="lines"></div>
+    </div>
+  </div>
+</div></header>
+
+<div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="band scan" id="scan"><div class="wrap">
+  <div class="scanhead rv">
+    <h2>How much is your business leaking?</h2>
+    <p class="sub">Pick your business and adjust the numbers. The scanner shows what slow replies and missed calls likely cost you, and which AI agents would catch it.</p>
+  </div>
+  <div class="scanbox rv">
+    <div class="ctrl">
+      <div class="chips" id="chips" role="group" aria-label="Business type"></div>
+      <label for="s-leads">Leads and calls a month <output id="o-leads"></output></label><input type="range" id="s-leads" min="20" max="1000" step="10">
+      <label for="s-miss">Missed or answered too late <output id="o-miss"></output></label><input type="range" id="s-miss" min="5" max="80" step="1">
+      <label for="s-val">Average sale value <output id="o-val"></output></label><input type="range" id="s-val" min="50" max="20000" step="50">
+      <label for="s-close">Normal close rate <output id="o-close"></output></label><input type="range" id="s-close" min="2" max="60" step="1">
+      <p class="note">Starting figures are rough examples for each industry. Change them to yours.</p>
+    </div>
+    <div class="read" aria-live="polite">
+      <div class="lbl">Estimated sales lost each month</div>
+      <div class="big" id="r-lost">$0</div>
+      <div class="yr"><span id="r-year">$0</span> a year</div>
+      <div class="meter"><i id="r-bar"></i></div>
+      <div class="rec">Catching even half of those leads with AI agents could win back <b id="r-back">$0</b> a month.</div>
+      <div class="lbl" style="margin-top:18px">Agents I'd build for you</div>
+      <ul class="agents" id="r-agents"></ul>
+      <a class="btn" href="https://calendly.com/chrisdigital1000/new-meeting">Get my free AI sales audit <span class="ar">→</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="howto">
+    <div class="rv">
+      <h2>Your AI sales team, working together</h2>
+      <p class="sub">Intake, qualifying, booking and follow-up agents hand leads to each other across calls, SMS, DMs, email and website chat. Nothing waits on a person until the appointment is on the calendar. Every system is mapped with you first, tested with guardrails before it goes live, and documented so your team can run it.</p>
+    </div>
+    <figure class="deskph rv"><img src="desk.jpg" alt="Ayomide at his workstation building an automation" loading="lazy"><figcaption>At the desk in Lagos</figcaption></figure>
+  </div>
+  <div class="fig rv" id="pipe" role="img" aria-label="A lead moves from a call or form, through an AI receptionist, lead scoring, the CRM and follow-up, to a booked appointment"></div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <h2 class="rv">Selected work</h2>
+  <p class="sub rv">Systems built for real businesses in franchising, real estate, accounting, pet care, roofing and print.</p>
+  <div class="work">
+    <article class="case wide rv">
+      <div>
+        <div class="who">Open Container · wine bar franchise</div>
+        <h3>14-stage franchise pipeline with an AI qualification agent</h3>
+        <p>Prospective franchisees arrive from several sources at different stages. I built the pipeline so every lead is scored, routed to the right sequence and followed up for three months without anyone chasing it.</p>
+        <ul><li>n8n + Claude agent that scores and routes each lead</li><li>Franchise pipeline and 8 GoHighLevel workflows</li><li>Email nurture by stage, plus a 90-day SMS track</li></ul>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">Claude API</span><span class="tag">GoHighLevel</span><span class="tag">SMS</span></div>
+      </div>
+      <div class="nums"><div><b data-to="32">32</b><span>emails written and built</span></div><div><b data-to="4">4</b><span>nurture sequences</span></div><div><b data-to="8">8</b><span>GHL workflows</span></div><div><b data-to="90">90</b><span>days of SMS follow-up</span></div></div>
+    </article>
+    <article class="case rv">
+      <div class="who">Real Deal Home Solutions · real estate</div>
+      <h3>70+ workflows rebuilt, with an AI voice bot</h3>
+      <p>Rebuilt the GoHighLevel account from the ground up: speed-to-lead follow-up so new leads hear back in minutes, and an AI voice bot on the phones.</p>
+      <div class="tags"><span class="tag">GoHighLevel</span><span class="tag">Voice AI</span><span class="tag">Speed-to-lead</span></div>
+    </article>
+    <article class="case rv">
+      <div class="who">MJI Accounting · Scenthound · a roofing company</div>
+      <h3>AI receptionists that answer 24/7 and book</h3>
+      <p>Voice agents that pick up every call, answer common questions, take the caller's details and put the appointment on the calendar, so no lead is lost after hours.</p>
+      <div class="tags"><span class="tag">Vapi</span><span class="tag">Retell AI</span><span class="tag">ElevenLabs</span></div>
+    </article>
+    <article class="case rv">
+      <div class="who">YPG Prints · event floor wraps</div>
+      <h3>Shopify store with a custom quote system</h3>
+      <p>A storefront for a print shop whose jobs are priced to size, with a quote flow that collects the event details the team needs before pricing.</p>
+      <div class="tags"><span class="tag">Shopify</span><span class="tag">Quote flow</span></div>
+    </article>
+    <article class="case rv">
+      <div class="who">CDG NEXUS · my own business</div>
+      <h3>I sell what I build</h3>
+      <p>I find and close my own clients through LinkedIn prospecting, discovery calls and proposals, so I build around how a business actually sells.</p>
+      <div class="tags"><span class="tag">LinkedIn outreach</span><span class="tag">Discovery calls</span><span class="tag">Proposals</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2 class="rv">Everything I build for you</h2>
+  <p class="sub rv">Designed around how your business sells, never a template. Packages from $250 to about $2,500, scoped after a short call.</p>
+  <div class="svcgrp rv"><span>AI and automation</span></div>
+  <div class="svc five">
+    <article class="rv"><svg viewBox="0 0 40 40"><path d="M10 6h6l3 8-4 3a18 18 0 0 0 8 8l3-4 8 3v6a3 3 0 0 1-3 3C17 33 7 23 7 9a3 3 0 0 1 3-3z"/></svg><h3>AI voice receptionists</h3><p>Answer every call 24/7, so after-hours leads aren't lost.</p><ul><li>Vapi or Retell, ElevenLabs voices</li><li>Qualifies callers, answers FAQs</li><li>Books straight into your calendar</li><li>Call summaries into your CRM</li></ul></article>
+    <article class="rv"><svg viewBox="0 0 40 40"><circle cx="20" cy="14" r="7"/><path d="M8 34c2-7 7-10 12-10s10 3 12 10"/><path d="M31 8l3-3M9 8 6 5"/></svg><h3>Custom AI agents</h3><p>Reasoning agents on Claude and GPT, built around your process.</p><ul><li>Tool use and function calling</li><li>Website, WhatsApp, SMS and DM agents</li><li>Guardrails and testing before go-live</li><li>Human approval before anything sensitive</li></ul></article>
+    <article class="rv"><svg viewBox="0 0 40 40"><circle cx="8" cy="20" r="4"/><circle cx="32" cy="10" r="4"/><circle cx="32" cy="30" r="4"/><path d="M12 20h8l8-10M20 20l8 10"/></svg><h3>Multi-agent workflows</h3><p>A team of agents that hand leads to each other.</p><ul><li>Intake, qualification, follow-up and handoff agents</li><li>Across calls, SMS, DMs, email and chat</li><li>n8n, Make, Zapier, APIs and webhooks</li><li>Error alerts, retries and run logs</li></ul></article>
+    <article class="rv"><svg viewBox="0 0 40 40"><path d="M8 8h18l6 6v18H8z"/><path d="M26 8v6h6M13 20h14M13 26h10"/></svg><h3>RAG knowledge assistants</h3><p>Agents that answer from your own documents.</p><ul><li>Grounded in your pricing, policies and FAQs</li><li>Vector search over your files</li><li>For customers or your own team</li><li>Connected to Google Workspace and your CRM</li></ul></article>
+    <article class="rv"><svg viewBox="0 0 40 40"><rect x="5" y="7" width="8" height="26" rx="2"/><rect x="16" y="7" width="8" height="18" rx="2"/><rect x="27" y="7" width="8" height="11" rx="2"/></svg><h3>CRM setup and pipelines</h3><p>Every lead with a stage, an owner and a next step.</p><ul><li>GoHighLevel and Zoho CRM</li><li>Pipelines, tags and lead routing</li><li>Missed-call text-back, speed-to-lead</li><li>Dashboards for your sales team</li></ul></article>
+  </div>
+  <div class="svcgrp rv"><span>Apps, websites and growth</span></div>
+  <div class="svc">
+    <article class="rv"><svg viewBox="0 0 40 40"><rect x="11" y="4" width="18" height="32" rx="3"/><path d="M17 30h6"/></svg><h3>Custom CRM platforms and apps</h3><p>Software built for your business when off-the-shelf doesn't fit.</p><ul><li>Custom CRMs and client portals</li><li>Booking, quoting and order systems</li><li>Marketplace and multi-vendor apps</li><li>Clickable prototype before the build</li></ul></article>
+    <article class="rv"><svg viewBox="0 0 40 40"><rect x="4" y="7" width="32" height="24" rx="3"/><path d="M4 13h32M14 36h12"/></svg><h3>Websites, funnels and stores</h3><p>Sites that turn visitors into enquiries and sales.</p><ul><li>Webflow and GoHighLevel sites</li><li>Sales funnels and landing pages</li><li>Shopify stores with custom quoting</li><li>SEO and website audits</li></ul></article>
+    <article class="rv"><svg viewBox="0 0 40 40"><path d="M6 30l9-9 6 6 13-13"/><path d="M26 14h8v8"/></svg><h3>Sales and marketing</h3><p>The strategy and follow-up that fills your calendar.</p><ul><li>Marketing and ads strategy</li><li>Email and SMS nurture sequences</li><li>LinkedIn outreach and lead generation</li><li>A2P 10DLC for US texting</li></ul></article>
+    <article class="rv"><svg viewBox="0 0 40 40"><rect x="5" y="9" width="22" height="22" rx="3"/><path d="M27 16l8-5v18l-8-5"/></svg><h3>Content and AI video ads</h3><p>Content that keeps your brand in front of buyers.</p><ul><li>AI UGC video ads for TikTok, Instagram, Facebook</li><li>Cinematic brand films</li><li>Social media content and management</li><li>Posts with images, built around offers</li></ul></article>
+  </div>
+</div></section>
+
+<section class="band offers"><div class="wrap">
+  <h2 class="rv">Start here</h2>
+  <p class="sub rv">Three ways to work together, all built around your business.</p>
+  <div class="offer">
+    <article class="rv"><span class="price">Free</span><h3>AI Sales Audit</h3><p>Your 3 biggest sales leaks, what they likely cost you, and the fix. No pitch deck.</p><a href="https://calendly.com/chrisdigital1000/new-meeting">Book the audit →</a></article>
+    <article class="rv"><span class="price">Free</span><h3>Custom AI Blueprint</h3><p>A map of where calls, DMs and web leads slip through, the AI agent I'd design for you, and the CRM or app your team needs. You keep it either way.</p><a href="https://calendly.com/chrisdigital1000/new-meeting">Get the blueprint →</a></article>
+    <article class="rv hot"><span class="price">$250 pilot</span><h3>Holiday Lead Catcher</h3><p>A 24/7 AI receptionist for calls, texts and DMs, missed-call text-back and bookings into your calendar, live before Dec 24. Credited toward a full setup. 5 spots.</p><a href="https://www.linkedin.com/in/ayomide-amudafunnel">Claim a spot on LinkedIn →</a></article>
+  </div>
+</div></section>
+
+<section class="band" id="posts"><div class="wrap">
+  <div class="postshead rv"><div><h2>Latest from LinkedIn</h2><p class="sub">What I'm building and sharing each week.</p></div><a class="btn ghost" href="https://www.linkedin.com/in/ayomide-amudafunnel/recent-activity/all/">All posts →</a></div>
+  <div class="posts" id="postlist"></div>
+</div></section>
+
+<section class="band dark" id="stack"><div class="wrap">
+  <h2 class="rv">Tools I work in</h2>
+  <p class="sub rv">Used hands-on in client projects.</p>
+  <div class="stack rv">
+    <div><h3>Automation</h3><div class="tags"><span class="tag">n8n</span><span class="tag">Make</span><span class="tag">Zapier</span><span class="tag">Webhooks and APIs</span></div></div>
+    <div><h3>AI and voice</h3><div class="tags"><span class="tag">Claude API</span><span class="tag">OpenAI API</span><span class="tag">Vapi</span><span class="tag">Retell AI</span><span class="tag">ElevenLabs</span></div></div>
+    <div><h3>CRM and marketing</h3><div class="tags"><span class="tag">GoHighLevel</span><span class="tag">Zoho CRM</span><span class="tag">ActiveCampaign</span><span class="tag">Mailchimp</span><span class="tag">A2P 10DLC</span></div></div>
+    <div><h3>Web and commerce</h3><div class="tags"><span class="tag">Shopify</span><span class="tag">Webflow</span></div></div>
+    <div><h3>Learning now</h3><div class="tags"><span class="tag next">RAG</span><span class="tag next">Vector databases</span><span class="tag next">FastAPI</span></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <div class="rv abtxt">
+    <figure class="gradph"><img src="grad.jpg" alt="Ayomide Amuda in his University of Lagos Mechanical Engineering sash" loading="lazy"></figure>
+    <h2>About</h2>
+    <p>I trained as a mechanical engineer at the University of Lagos, and I still think about automations the way I learned to think about machines: every part has a job, every failure needs a path, and the whole thing has to keep running when nobody is watching.</p>
+    <p>In 2025 I started CDG NEXUS to build AI agents, apps and marketing systems for medical, real estate, franchise and local service businesses in the US, Canada, the UK and beyond. I'm also open to full-time remote roles in AI automation, and to AI training and evaluation work.</p>
+  </div>
+  <dl class="facts rv">
+    <div><dt>Based in</dt><dd>Lagos, Nigeria · works remotely</dd></div>
+    <div><dt>Business</dt><dd>Founder, CDG NEXUS (2025)</dd></div>
+    <div><dt>Education</dt><dd>B.Sc. Mechanical Engineering, University of Lagos, 2025</dd></div>
+    <div><dt>Focus</dt><dd>AI agents, voice receptionists, automation, custom CRMs and apps, marketing</dd></div>
+    <div><dt>Open to</dt><dd>Client projects, remote AI automation roles, AI training work</dd></div>
+  </dl>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div class="rv">
+    <h2>Let's find the leads you're losing</h2>
+    <p>Tell me how calls and enquiries reach you today. I'll reply with where leads are slipping and what I'd build first.</p>
+  </div>
+  <div class="clist rv">
+    <a href="mailto:chrisdigital1000@gmail.com">chrisdigital1000@gmail.com <span>Email →</span></a>
+    <a href="https://calendly.com/chrisdigital1000/new-meeting">Book a free call <span>Calendly →</span></a>
+    <a href="https://www.linkedin.com/in/ayomide-amudafunnel">linkedin.com/in/ayomide-amudafunnel <span>LinkedIn →</span></a>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap"><span>© 2026 Ayomide Amuda · CDG NEXUS</span><span>Lagos, Nigeria</span></div></footer>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// tool strip
+const tools=['GoHighLevel','n8n','Claude','Vapi','Retell AI','ElevenLabs','Make','Zapier','OpenAI','Zoho CRM','ActiveCampaign','Shopify','Webflow'];
+const one=tools.map(t=>`<span>${t}</span>`).join('');
+document.getElementById('track').innerHTML=one+one;
+// rotating word
+const words=['answers','qualifies','books','follows up with'];
+// ===== POSTS: add a new post at the top of this list =====
+const LI='https://www.linkedin.com/in/ayomide-amudafunnel/recent-activity/all/';
+const posts=[
+ {when:'Dec 2026',tag:'Offer',title:'Your leads don\'t take Christmas off',text:'From Dec 24 to Jan 2 most owners switch off. Customers don\'t. A Holiday Lead Catcher answers calls, texts and DMs and books them for when you\'re back.',url:LI},
+ {when:'Dec 2026',tag:'Insight',title:'6 local businesses, 4 sales leaks',text:'A roofer, a venue, a cleaner, a realtor, a gym and a med spa. Every one had slow replies, no follow-up, invisible markets or no repeat business.',url:LI},
+ {when:'Dec 2026',tag:'Offer',title:'Free Custom AI Blueprint',text:'A med spa, a roofer and a law firm lose leads in different places. So why use the same chatbot and CRM? I map yours and design the agent.',url:LI},
+ {when:'Nov 2026',tag:'Franchising',title:'The 14-day FDD follow-up workflow',text:'Candidates rarely say no after the FDD. They go quiet. Here is the day-by-day follow-up I build so no one is left alone with 200 pages.',url:LI},
+ {when:'Nov 2026',tag:'Franchising',title:'Franchise brands have a weekend problem',text:'A form on Friday night, a reply on Monday morning, and the candidate has already spoken to two other brands. The 60-second fix.',url:LI},
+ {when:'Nov 2026',tag:'Franchising',title:'With and without a response system',text:'Same lead, same ad spend, same team. The only difference is the first 5 minutes after Sarah fills out the form.',url:LI}
+];
+const pl=document.getElementById('postlist');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+pl.innerHTML=posts.map(p=>`<a class="post rv" href="${esc(p.url)}"><div class="pm"><span class="ptag">${esc(p.tag)}</span><span>${esc(p.when)}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><span class="pgo">Read on LinkedIn →</span></a>`).join('');
+// ===== LEAK SCANNER =====
+const biz={'Roofer':[90,40,8500,25,['Voice receptionist for every call','Instant quote follow-up by SMS','Reviews and referral agent']],'Med spa':[220,35,450,30,['24/7 booking agent on calls and DMs','Rebooking and reminder agent','No-show recovery texts']],'Real estate':[150,45,9000,3,['Speed-to-lead text in 60 seconds','Buyer and seller qualifier','Long-term nurture agent']],'Law firm':[80,40,4000,20,['Intake agent that screens cases','Consult booking into your calendar','Follow-up for undecided callers']],'Franchise':[120,50,40000,2,['Instant candidate reply and qualifier','14-day FDD follow-up agent','Discovery Day booking']],'Gym':[200,35,600,25,['Trial booking agent on site and DMs','Lead follow-up until they visit','Win-back agent for lapsed members']]};
+const $=id=>document.getElementById(id);
+let cur='Roofer';
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+const setBiz=k=>{cur=k;const b=biz[k];$('s-leads').value=b[0];$('s-miss').value=b[1];$('s-val').value=b[2];$('s-close').value=b[3];
+  document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.textContent===k));calc()};
+const calc=()=>{const L=+$('s-leads').value,M=+$('s-miss').value,V=+$('s-val').value,C=+$('s-close').value;
+  $('o-leads').textContent=L;$('o-miss').textContent=M+'%';$('o-val').textContent=money(V);$('o-close').textContent=C+'%';
+  const lost=L*(M/100)*(C/100)*V;$('r-lost').textContent=money(lost);$('r-year').textContent=money(lost*12);$('r-back').textContent=money(lost/2);
+  $('r-bar').style.width=Math.min(100,M*1.25)+'%';
+  $('r-agents').innerHTML=biz[cur][4].map(a=>`<li>${esc(a)}</li>`).join('')};
+$('chips').innerHTML=Object.keys(biz).map(k=>`<button type="button" aria-pressed="false">${k}</button>`).join('');
+$('chips').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')setBiz(e.target.textContent)});
+['s-leads','s-miss','s-val','s-close'].forEach(i=>$(i).addEventListener('input',calc));
+setBiz('Roofer');let wi=0;const sw=document.getElementById('swap');
+if(!reduce)setInterval(()=>{wi=(wi+1)%words.length;sw.innerHTML=`<span>${words[wi]}</span>`},2400);
+// photo fallback
+const ph=document.getElementById('photo');if(ph&&ph.complete&&ph.naturalWidth)document.getElementById('mono').remove();
+if(ph)ph.addEventListener('load',()=>{const m=document.getElementById('mono');if(m)m.remove()});
+// sample call
+const script=[['who','Caller','Hi, my roof is leaking. Can someone come out this week?'],['ai','Agent','Sorry to hear that. I can book an inspection. What\'s the address?'],['who','Caller','14 Oak Street.'],['ai','Agent','Done. Tuesday at 10:30 works. I\'ve texted you the confirmation.']];
+const box=document.getElementById('lines'),toast=document.getElementById('toast');
+let li=0;
+const step=()=>{
+  if(li===0){box.innerHTML='';toast.classList.remove('on')}
+  const [c,n,t]=script[li];
+  const p=document.createElement('p');p.className=c==='ai'?'ai':'';
+  const b=document.createElement('b');b.className='who';b.textContent=n+': ';
+  p.append(b,document.createTextNode(t));box.append(p);
+  li++;
+  if(li===script.length){setTimeout(()=>toast.classList.add('on'),500);li=0;setTimeout(step,5200)}else setTimeout(step,1700);
+};
+if(reduce){li=0;script.forEach(()=>step());toast.classList.add('on')}else step();
+// counters
+const count=el=>{const to=+el.dataset.to,suf=el.dataset.suf||'';if(reduce){el.textContent=to+suf;return}
+  const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(to*(1-(1-k)**3))+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+// reveal + counters on view, with a fallback so nothing stays hidden
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-to]').forEach(count);io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv,.figs').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
+// pipeline
+const pipe=document.getElementById('pipe');
+const st=[['Call, DM or form','a lead comes in'],['Intake agent','answers in seconds'],['Qualifier agent','rates the fit'],['CRM pipeline','stage and owner set'],['Follow-up agent','SMS and email'],['Booked','on the calendar']];
+const draw=()=>{
+  const W=pipe.clientWidth,H=pipe.clientHeight,v=W<640;
+  const pts=st.map((s,i)=>v?{x:44,y:40+i*(H-80)/(st.length-1)}:{x:80+i*(W-160)/(st.length-1),y:H*.42});
+  const d='M'+pts.map(p=>p.x+' '+p.y).join(' L');
+  const gaps=['under a minute','instant','instant','minutes','days 1 to 90'];
+  const nodes=pts.map((p,i)=>{const last=i===st.length-1,lx=v?p.x+32:p.x,ly=v?p.y-2:p.y+50,a=v?'start':'middle';
+    return `<circle cx="${p.x}" cy="${p.y}" r="19" fill="${last?'var(--red)':'var(--panel)'}" stroke="${last?'var(--red)':'var(--ink)'}" stroke-width="2"/>
+    <text x="${p.x}" y="${p.y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="${last?'#fff':'var(--ink)'}" style="stroke:none">${last?'✓':i+1}</text>
+    <text x="${lx}" y="${ly}" text-anchor="${a}" font-size="15.5" font-weight="600" fill="var(--ink)">${st[i][0]}</text>
+    <text x="${lx}" y="${ly+19}" text-anchor="${a}" font-size="14" fill="var(--soft)">${st[i][1]}</text>`}).join('');
+  const gl=v?'':pts.slice(0,-1).map((p,i)=>`<text x="${(p.x+pts[i+1].x)/2}" y="${p.y-18}" text-anchor="middle" font-size="13" fill="var(--soft)">${gaps[i]}</text>`).join('');
+  const tok=reduce?'':`<circle r="8" fill="var(--red)"><animateMotion dur="6s" repeatCount="indefinite" path="${d}"/></circle><circle r="8" fill="none" stroke="var(--red)" stroke-width="2"><animateMotion dur="6s" repeatCount="indefinite" path="${d}"/><animate attributeName="r" values="8;20" dur="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="1.2s" repeatCount="indefinite"/></circle>`;
+  pipe.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><style>text{paint-order:stroke;stroke:var(--panel);stroke-width:4px;font-family:Inter,sans-serif}</style>
+  <path d="${d}" fill="none" stroke="var(--line)" stroke-width="12" stroke-linecap="round"/>
+  <path d="${d}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round">${reduce?'':'<animate attributeName="stroke-dashoffset" from="22" to="0" dur="1s" repeatCount="indefinite"/>'}</path>
+  ${gl}${nodes}${tok}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(pipe);
+}
+</script>
